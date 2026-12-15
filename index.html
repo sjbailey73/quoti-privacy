@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quoti — Multiply &amp; Divide Math Facts</title>
+  <style>
+    :root {
+      --bg: #0b172a;
+      --card: #122136;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #2dd4bf;
+      --sky: #7dd3fc;
+      --border: #253b56;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(155deg, #0b172a 0%, #0e3951 55%, #0f626a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .hero {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(18, 33, 54, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.16);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 16px 0 8px; font-size: 3rem; letter-spacing: -0.02em; }
+    .subtitle { font-size: 1.2rem; color: var(--sky); margin: 0 0 18px; font-weight: 600; }
+    p { color: var(--muted); line-height: 1.6; max-width: 560px; margin: 0 auto 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 24px 0 32px;
+      text-align: left;
+    }
+    .tile {
+      background: rgba(11, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .tile strong { display: block; color: var(--text); margin-bottom: 4px; }
+    .tile span { font-size: 0.9rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    a { color: var(--sky); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <span class="badge">Multiply &times; Divide</span>
+    <h1>Quoti</h1>
+    <div class="subtitle">Smart Tricks, Fun Games &amp; Fast Math Fluency</div>
+    <p>
+      Master all 144 multiplication facts and 144 division facts at your own pace with step-by-step
+      mental math shortcuts, interactive Fact Triangles, 7 stress-free refresher activities, and customizable themes.
+    </p>
+    <div class="grid">
+      <div class="tile">
+        <strong>12&times;12 Mastery Board</strong>
+        <span>Track recall speed and unlock new tables in smart pedagogical order.</span>
+      </div>
+      <div class="tile">
+        <strong>Secret Tricks</strong>
+        <span>Visual dot-array strategies and turnaround hints that build true number sense.</span>
+      </div>
+      <div class="tile">
+        <strong>7 Refresher Modes</strong>
+        <span>Fact Triangles, Skip-Count Trail, Match-Up Pairs, True or Trick, and more.</span>
+      </div>
+    </div>
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="app-ads.txt">app-ads.txt</a>
+    </footer>
+  </section>
+</body>
+</html>
